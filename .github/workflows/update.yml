@@ -1,0 +1,69 @@
+name: Update Subscription
+
+on:
+  schedule:
+    - cron: "0 */6 * * *" # 每 6 小时（UTC）抓取+测速一次
+  workflow_dispatch: # 支持手动触发
+
+permissions:
+  contents: write
+
+concurrency:
+  group: update
+  cancel-in-progress: true
+
+jobs:
+  update:
+    runs-on: ubuntu-latest
+    timeout-minutes: 40
+    steps:
+      - uses: actions/checkout@v4
+
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+
+      - name: Install deps
+        run: pip install pyyaml
+
+      - name: Fetch sources and merge
+        run: python scripts/fetch_and_merge.py
+
+      - name: Setup mihomo core
+        run: |
+          TAG=$(curl -sIL -o /dev/null -w '%{url_effective}' \
+            https://github.com/MetaCubeX/mihomo/releases/latest | grep -oE '[^/]+$')
+          echo "mihomo tag: $TAG"
+          # 不同版本的资产命名不同，按候选依次尝试，失败则回退 SourceForge 镜像
+          rm -f mihomo.gz
+          for name in \
+            "mihomo-linux-amd64-compatible-$TAG.gz" \
+            "mihomo-linux-amd64-$TAG.gz" \
+            "mihomo-linux-amd64-v1-$TAG.gz"; do
+            echo "try $name"
+            curl -sfL -o mihomo.gz \
+              "https://github.com/MetaCubeX/mihomo/releases/download/$TAG/$name" \
+              && [ "$(wc -c < mihomo.gz)" -gt 1000000 ] && break
+            rm -f mihomo.gz
+          done
+          if [ ! -s mihomo.gz ]; then
+            echo "fallback: sourceforge mirror"
+            curl -sfL -o mihomo.gz \
+              "https://downloads.sourceforge.net/project/mihomo.mirror/$TAG/mihomo-linux-amd64-compatible-$TAG.gz"
+          fi
+          gunzip -f mihomo.gz && chmod +x mihomo && ./mihomo -v
+
+      - name: Speed test and filter
+        run: python scripts/speedtest.py
+
+      - name: Commit results
+        run: |
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add output/ || true
+          if git diff --cached --quiet; then
+            echo "no changes"
+          else
+            git commit -m "update: $(date -u '+%Y-%m-%d %H:%M') UTC"
+            git push
+          fi

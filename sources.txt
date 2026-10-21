@@ -1,0 +1,18 @@
+# 订阅源列表：每行一个 URL，# 开头为注释
+# 支持格式：base64 编码的节点 URI 列表 / 明文节点 URI 列表 / Clash YAML（含 proxies:）
+# 想增删源直接改这里即可
+
+# Pawdroid/Free-servers（每 6 小时更新）
+https://raw.githubusercontent.com/Pawdroid/Free-servers/main/sub
+
+# free-nodes/v2rayfree（原 aiboboxx，每日更新）
+https://raw.githubusercontent.com/free-nodes/v2rayfree/main/sub
+
+# peasoft/NoMoreWalls（每日更新）
+https://raw.githubusercontent.com/peasoft/NoMoreWalls/master/list.txt
+
+# mahdibland/V2RayAggregator（每日聚合）
+https://raw.githubusercontent.com/mahdibland/V2RayAggregator/master/Eternity
+
+# awesome-vpn/awesome-vpn（每日更新）
+https://raw.githubusercontent.com/awesome-vpn/awesome-vpn/master/all
