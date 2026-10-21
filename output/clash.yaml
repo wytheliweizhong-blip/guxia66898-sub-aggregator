@@ -1,0 +1,338 @@
+mixed-port: 7890
+allow-lan: false
+mode: rule
+log-level: warning
+proxies:
+- name: United
+  type: vless
+  server: tk1.high-speed-test-56424.me
+  port: 443
+  uuid: 37615d66-5467-44a3-bc23-f2c3bef7f761
+  udp: true
+  tls: true
+  servername: aws.amazon.com
+  reality-opts:
+    public-key: p8VhFzvFOBAhWAEAeWmwDxT3xBSRsGYixqi0qnLFnBM
+    short-id: 21270a66
+  client-fingerprint: chrome
+  flow: xtls-rprx-vision
+- name: 🇨🇦CA-149.22.95.183-0101
+  type: ss
+  server: 149.22.95.183
+  port: 443
+  cipher: aes-128-gcm
+  password: shadowsocks
+  udp: true
+- name: United#7
+  type: ss
+  server: 107.155.57.11
+  port: 8080
+  cipher: rc4-md5
+  password: 14fFPrbezE3HDZzsMOr6
+  udp: true
+- name: United#2
+  type: vless
+  server: ww13.levikogjgfdd.ir
+  port: 23576
+  uuid: 48ff2b70-e180-582f-8866-d9a2edeed5f5
+  udp: true
+  tls: true
+  servername: fuck.rkn
+  reality-opts:
+    public-key: 1y5h2FGWKXTJ9xLPCqPo6Mw7RxoZzh6fGkEQKNxpZ3s
+    short-id: '01'
+  client-fingerprint: chrome
+  flow: xtls-rprx-vision
+- name: 🇺🇸US-138.199.42.68-0054
+  type: ss
+  server: 138.199.42.68
+  port: 8080
+  cipher: rc4-md5
+  password: 14fFPrbezE3HDZzsMOr6
+  udp: true
+- name: 🇺🇸US-173.244.56.9-0095
+  type: ss
+  server: 173.244.56.9
+  port: 443
+  cipher: aes-128-gcm
+  password: shadowsocks
+  udp: true
+- name: United#9
+  type: ss
+  server: 185.230.230.18
+  port: 19999
+  cipher: aes-256-gcm
+  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
+  udp: true
+- name: '🇺🇸[www.v2nodes.com] ss-US-1602... #1'
+  type: ss
+  server: 45.86.51.18
+  port: 19999
+  cipher: aes-256-gcm
+  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
+  udp: true
+- name: '🇺🇸[www.v2nodes.com] ss-US-1602... #3'
+  type: ss
+  server: 185.215.132.9
+  port: 19999
+  cipher: aes-256-gcm
+  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
+  udp: true
+- name: 🇺🇸[www.v2nodes.com] ss-US-1602...
+  type: ss
+  server: 193.151.163.18
+  port: 19999
+  cipher: aes-256-gcm
+  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
+  udp: true
+- name: United#8
+  type: ss
+  server: 185.215.132.18
+  port: 19999
+  cipher: aes-256-gcm
+  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
+  udp: true
+- name: 🇺🇸US-173.244.56.6-0097
+  type: ss
+  server: 173.244.56.6
+  port: 443
+  cipher: aes-128-gcm
+  password: shadowsocks
+  udp: true
+- name: '🇺🇸[www.v2nodes.com] ss-US-1602... #2'
+  type: ss
+  server: 193.151.160.18
+  port: 19999
+  cipher: aes-256-gcm
+  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
+  udp: true
+- name: 🇨🇦CA-137.184.174.93-0094
+  type: ss
+  server: 137.184.174.93
+  port: 8080
+  cipher: rc4-md5
+  password: 14fFPrbezE3HDZzsMOr6
+  udp: true
+- name: 🇯🇵JP-149.22.87.241-0109
+  type: ss
+  server: 149.22.87.241
+  port: 443
+  cipher: aes-128-gcm
+  password: shadowsocks
+  udp: true
+- name: 🇺🇸US-156.146.38.170-0052
+  type: ss
+  server: 156.146.38.170
+  port: 443
+  cipher: aes-128-gcm
+  password: shadowsocks
+  udp: true
+- name: 🇺🇸US-37.19.198.236-0057
+  type: ss
+  server: 37.19.198.236
+  port: 443
+  cipher: aes-128-gcm
+  password: shadowsocks
+  udp: true
+- name: 🇺🇸US-156.146.38.169-0098
+  type: ss
+  server: 156.146.38.169
+  port: 443
+  cipher: aes-128-gcm
+  password: shadowsocks
+  udp: true
+- name: 🇺🇸US-156.146.38.168-0051
+  type: ss
+  server: 156.146.38.168
+  port: 443
+  cipher: aes-128-gcm
+  password: shadowsocks
+  udp: true
+- name: 🇺🇸US-37.19.198.244-0055
+  type: ss
+  server: 37.19.198.244
+  port: 443
+  cipher: aes-128-gcm
+  password: shadowsocks
+  udp: true
+- name: 🇺🇸US-37.19.198.160-0056
+  type: ss
+  server: 37.19.198.160
+  port: 443
+  cipher: aes-128-gcm
+  password: shadowsocks
+  udp: true
+- name: 🇺🇸US-37.19.198.243-0058
+  type: ss
+  server: 37.19.198.243
+  port: 443
+  cipher: aes-128-gcm
+  password: shadowsocks
+  udp: true
+- name: 🇭🇰[www.v2nodes.com] vless-HK
+  type: vless
+  server: 104.21.91.244
+  port: 443
+  uuid: e6df2095-a73c-4043-8693-8d5a03686870
+  udp: true
+  tls: true
+  servername: lucasjow.us.ci
+  network: ws
+  ws-opts:
+    path: /?TELEGRAM--MARAMBASHI--MARAMBASHI--MARAMBASHI--MARAMBASHI?edfp=chrome
+    headers:
+      Host: lucasjow.us.ci
+- name: '🇳🇱 荷兰 | NLD #2'
+  type: vless
+  server: 188.164.248.216
+  port: 443
+  uuid: d342d11e-d224-4463-b982-532309285094
+  udp: true
+  tls: true
+  servername: ccc.010304.xyz
+  network: ws
+  ws-opts:
+    path: /fp=chrome
+    headers:
+      Host: ccc.010304.xyz
+- name: '🇸🇬[www.v2nodes.com] vless-SG #3'
+  type: vless
+  server: 104.18.41.190
+  port: 443
+  uuid: e6df2095-a73c-4043-8693-8d5a03686870
+  udp: true
+  tls: true
+  servername: lucasjow.us.ci
+  network: ws
+  ws-opts:
+    path: /cart/docs/www/proxyip=108.160.132.132fp=chrome
+    headers:
+      Host: lucasjow.us.ci
+- name: '🇺🇸 美国 | USA #4'
+  type: vless
+  server: 104.18.35.86
+  port: 2082
+  uuid: e5cc16a6-ea42-46b2-82ae-ad2157e1641b
+  udp: true
+  network: ws
+  ws-opts:
+    path: /fp
+    headers:
+      Host: hhlfy.twiladaphne.ndjp.net
+- name: 美国+CloudFlare节点#3
+  type: vless
+  server: 172.67.155.65
+  port: 2053
+  uuid: e6df2095-a73c-4043-8693-8d5a03686870
+  udp: true
+  tls: true
+  servername: lucasjow.us.ci
+  network: ws
+  ws-opts:
+    path: /?Telegram---PLANB_NET---PLANB_NET---PLANB_NET---PLANB_NET?ed=2560
+    headers:
+      Host: lucasjow.us.ci
+- name: United#5
+  type: vless
+  server: 104.18.0.181
+  port: 2082
+  uuid: e5cc16a6-ea42-46b2-82ae-ad2157e1641b
+  udp: true
+  network: ws
+  ws-opts:
+    path: /fp
+    headers:
+      Host: hhlfy.twiladaphne.ndjp.net
+- name: '🇮🇹[www.v2nodes.com] vless-IT-1... #1'
+  type: vless
+  server: cf.090227.xyz
+  port: 443
+  uuid: d342d11e-d224-4463-b982-532309285094
+  udp: true
+  tls: true
+  servername: ccc.010304.xyz
+  network: ws
+  ws-opts:
+    path: /fp=chrome
+    headers:
+      Host: ccc.010304.xyz
+- name: 🇺🇸US-156.146.38.167-0053
+  type: ss
+  server: 156.146.38.167
+  port: 443
+  cipher: aes-128-gcm
+  password: shadowsocks
+  udp: true
+proxy-groups:
+- name: PROXY
+  type: select
+  proxies:
+  - AUTO
+  - United
+  - 🇨🇦CA-149.22.95.183-0101
+  - United#7
+  - United#2
+  - 🇺🇸US-138.199.42.68-0054
+  - 🇺🇸US-173.244.56.9-0095
+  - United#9
+  - '🇺🇸[www.v2nodes.com] ss-US-1602... #1'
+  - '🇺🇸[www.v2nodes.com] ss-US-1602... #3'
+  - 🇺🇸[www.v2nodes.com] ss-US-1602...
+  - United#8
+  - 🇺🇸US-173.244.56.6-0097
+  - '🇺🇸[www.v2nodes.com] ss-US-1602... #2'
+  - 🇨🇦CA-137.184.174.93-0094
+  - 🇯🇵JP-149.22.87.241-0109
+  - 🇺🇸US-156.146.38.170-0052
+  - 🇺🇸US-37.19.198.236-0057
+  - 🇺🇸US-156.146.38.169-0098
+  - 🇺🇸US-156.146.38.168-0051
+  - 🇺🇸US-37.19.198.244-0055
+  - 🇺🇸US-37.19.198.160-0056
+  - 🇺🇸US-37.19.198.243-0058
+  - 🇭🇰[www.v2nodes.com] vless-HK
+  - '🇳🇱 荷兰 | NLD #2'
+  - '🇸🇬[www.v2nodes.com] vless-SG #3'
+  - '🇺🇸 美国 | USA #4'
+  - 美国+CloudFlare节点#3
+  - United#5
+  - '🇮🇹[www.v2nodes.com] vless-IT-1... #1'
+  - 🇺🇸US-156.146.38.167-0053
+- name: AUTO
+  type: url-test
+  url: https://www.gstatic.com/generate_204
+  interval: 300
+  tolerance: 50
+  proxies:
+  - United
+  - 🇨🇦CA-149.22.95.183-0101
+  - United#7
+  - United#2
+  - 🇺🇸US-138.199.42.68-0054
+  - 🇺🇸US-173.244.56.9-0095
+  - United#9
+  - '🇺🇸[www.v2nodes.com] ss-US-1602... #1'
+  - '🇺🇸[www.v2nodes.com] ss-US-1602... #3'
+  - 🇺🇸[www.v2nodes.com] ss-US-1602...
+  - United#8
+  - 🇺🇸US-173.244.56.6-0097
+  - '🇺🇸[www.v2nodes.com] ss-US-1602... #2'
+  - 🇨🇦CA-137.184.174.93-0094
+  - 🇯🇵JP-149.22.87.241-0109
+  - 🇺🇸US-156.146.38.170-0052
+  - 🇺🇸US-37.19.198.236-0057
+  - 🇺🇸US-156.146.38.169-0098
+  - 🇺🇸US-156.146.38.168-0051
+  - 🇺🇸US-37.19.198.244-0055
+  - 🇺🇸US-37.19.198.160-0056
+  - 🇺🇸US-37.19.198.243-0058
+  - 🇭🇰[www.v2nodes.com] vless-HK
+  - '🇳🇱 荷兰 | NLD #2'
+  - '🇸🇬[www.v2nodes.com] vless-SG #3'
+  - '🇺🇸 美国 | USA #4'
+  - 美国+CloudFlare节点#3
+  - United#5
+  - '🇮🇹[www.v2nodes.com] vless-IT-1... #1'
+  - 🇺🇸US-156.146.38.167-0053
+rules:
+- MATCH,PROXY
