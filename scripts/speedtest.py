@@ -27,6 +27,10 @@ from pathlib import Path
 
 import yaml
 
+# 测速必须直连：清掉代理环境变量，避免 urllib/curl 绕回本地代理
+for _k in ("HTTP_PROXY", "HTTPS_PROXY", "ALL_PROXY", "http_proxy", "https_proxy", "all_proxy"):
+    os.environ.pop(_k, None)
+
 ROOT = Path(__file__).resolve().parent.parent
 OUT = ROOT / "output"
 WORK = ROOT / "work"
@@ -97,8 +101,10 @@ def download_speed(name: str) -> float:
 
 
 def main():
-    proxies = yaml.safe_load((OUT / "merged.yaml").read_text(encoding="utf-8"))["proxies"]
-    uris_map = json.loads((OUT / "merged-uris.json").read_text(encoding="utf-8"))
+    nodes_file = Path(os.environ.get("NODES_FILE", str(OUT / "merged.yaml")))
+    uris_file = Path(os.environ.get("URIS_FILE", str(OUT / "merged-uris.json")))
+    proxies = yaml.safe_load(nodes_file.read_text(encoding="utf-8"))["proxies"]
+    uris_map = json.loads(uris_file.read_text(encoding="utf-8"))
     if LIMIT > 0:
         proxies = proxies[:LIMIT]
     print(f"loaded {len(proxies)} proxies")

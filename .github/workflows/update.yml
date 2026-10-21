@@ -1,9 +1,11 @@
 name: Update Subscription
 
 on:
-  schedule:
-    - cron: "0 */6 * * *" # 每 6 小时（UTC）抓取+测速一次
-  workflow_dispatch: # 支持手动触发
+  # 海外 runner 测速挑的是"海外快"的节点，墙内连不上，故停用定时；
+  # 改由本机 run_local.ps1 定时测速并 git push 回仓库。
+  # schedule:
+  #   - cron: "0 */6 * * *"
+  workflow_dispatch: # 仍支持在 Actions 页手动触发（临时备份用）
 
 permissions:
   contents: write

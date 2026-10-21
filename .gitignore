@@ -1,6 +1,8 @@
 work/
 mihomo
 mihomo.exe
+cfst/
+ips.csv
 *.gz
 *.zip
 __pycache__/
