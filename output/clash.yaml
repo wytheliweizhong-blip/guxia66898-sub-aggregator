@@ -3,86 +3,296 @@ allow-lan: false
 mode: rule
 log-level: warning
 proxies:
-- cipher: aes-256-gcm
-  name: 🇯🇵[www.v2nodes.com] ss-JP-1599...
-  password: BeaUf9c0AEWH40Pu
-  port: 8388
-  server: 154.36.158.197
+- name: 🇺🇸US-216.122.186.18-0134
   type: ss
-  udp: true
-- cipher: aes-256-gcm
-  name: '🇮🇹 意大利 | ITA #2'
-  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
+  server: 216.122.186.18
   port: 19999
-  server: 202.50.253.90
-  type: ss
-  udp: true
-- name: United#11
-  network: ws
-  port: 2082
-  server: 104.18.0.181
-  type: vless
-  udp: true
-  uuid: e5cc16a6-ea42-46b2-82ae-ad2157e1641b
-  ws-opts:
-    headers:
-      Host: hhlfy.twiladaphne.ndjp.net
-    path: /fp
-- cipher: aes-256-gcm
-  name: '🇮🇹 意大利 | ITA #1'
+  cipher: aes-256-gcm
   password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
-  port: 19999
-  server: 202.50.253.27
+  udp: true
+- name: 🇺🇸US-38.22.17.129-0216
   type: ss
+  server: 38.22.17.129
+  port: 19999
+  cipher: aes-256-gcm
+  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
   udp: true
-- name: United#8
-  network: ws
-  port: 2053
-  server: 172.67.155.65
-  servername: lucasjow.us.ci
-  tls: true
+- name: 🇺🇸US-172.111.36.151-0231
+  type: ss
+  server: 172.111.36.151
+  port: 19999
+  cipher: aes-256-gcm
+  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
+  udp: true
+- name: 🇺🇸US-172.111.36.189-0262
+  type: ss
+  server: 172.111.36.189
+  port: 19999
+  cipher: aes-256-gcm
+  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
+  udp: true
+- name: '🇺🇸[www.v2nodes.com] ss-US-1626... #9'
+  type: ss
+  server: 38.91.101.225
+  port: 19999
+  cipher: aes-256-gcm
+  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
+  udp: true
+- name: 🇺🇸US-167.88.63.15-0229
+  type: ss
+  server: 167.88.63.15
+  port: 19999
+  cipher: aes-256-gcm
+  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
+  udp: true
+- name: 🇺🇸US-142.202.49.107-0324
+  type: ss
+  server: 142.202.49.107
+  port: 19999
+  cipher: aes-256-gcm
+  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
+  udp: true
+- name: 🇺🇸US-216.106.183.96-0285
+  type: ss
+  server: 216.106.183.96
+  port: 19999
+  cipher: aes-256-gcm
+  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
+  udp: true
+- name: 🇺🇸US-38.91.100.216-0328
+  type: ss
+  server: 38.91.100.216
+  port: 19999
+  cipher: aes-256-gcm
+  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
+  udp: true
+- name: '🇺🇸[www.v2nodes.com] ss-US-1626... #7'
+  type: ss
+  server: 23.154.136.113
+  port: 19999
+  cipher: aes-256-gcm
+  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
+  udp: true
+- name: 🇺🇸US-169.197.141.52-0302
+  type: ss
+  server: 169.197.141.52
+  port: 19999
+  cipher: aes-256-gcm
+  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
+  udp: true
+- name: '🇺🇸 美国 | USA #2'
+  type: ss
+  server: 169.197.141.160
+  port: 19999
+  cipher: aes-256-gcm
+  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
+  udp: true
+- name: 🇺🇸US-38.121.43.231-0213
+  type: ss
+  server: 38.121.43.231
+  port: 19999
+  cipher: aes-256-gcm
+  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
+  udp: true
+- name: 🇺🇸US-38.107.226.107-0326
+  type: ss
+  server: 38.107.226.107
+  port: 19999
+  cipher: aes-256-gcm
+  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
+  udp: true
+- name: '🇺🇸 美国 | USA #20'
+  type: ss
+  server: 172.111.38.47
+  port: 19999
+  cipher: aes-256-gcm
+  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
+  udp: true
+- name: 🇺🇸US-38.121.43.181-0267
+  type: ss
+  server: 38.121.43.181
+  port: 19999
+  cipher: aes-256-gcm
+  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
+  udp: true
+- name: United#2
   type: vless
-  udp: true
-  uuid: e6df2095-a73c-4043-8693-8d5a03686870
-  ws-opts:
-    headers:
-      Host: lucasjow.us.ci
-    path: /cart/docs/www/proxyip
-- name: 🇪🇸[www.v2nodes.com] vless-ES-2...
-  network: ws
+  server: 47.253.226.114
   port: 443
-  server: 31.57.190.89
-  servername: ccc.010304.xyz
-  tls: true
-  type: vless
+  uuid: 055a1ce8-2a16-4a0d-a2c2-22826c9b2413
   udp: true
-  uuid: d342d11e-d224-4463-b982-532309285094
-  ws-opts:
-    headers:
-      Host: ccc.010304.xyz
-    path: /fp=chromefp=chrome
+  tls: true
+  servername: www.cloudflare.com
+  reality-opts:
+    public-key: Svl81isn16RPAFnjtmYw7A6TPnsEPLHuYYaJht65Rzc
+  client-fingerprint: chrome
+  flow: xtls-rprx-vision
+- name: United#4
+  type: vless
+  server: 159.89.87.21
+  port: 28190
+  uuid: 14c80e0e-f7ce-4991-94fc-99a1db4a9b1e
+  udp: true
+  tls: true
+  servername: aws.amazon.com
+  reality-opts:
+    public-key: ZJRnFU-1s1JOnO8E9uZ7b00l1fPEh63fGRbdBANFRno
+  client-fingerprint: chrome
+  flow: xtls-rprx-vision
+- name: '🇺🇸 美国 | USA #19'
+  type: ss
+  server: 68.67.199.171
+  port: 19999
+  cipher: aes-256-gcm
+  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
+  udp: true
+- name: 🇺🇸US-45.86.51.18-0139
+  type: ss
+  server: 45.86.51.18
+  port: 19999
+  cipher: aes-256-gcm
+  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
+  udp: true
+- name: '🇺🇸[www.v2nodes.com] ss-US-1626... #6'
+  type: ss
+  server: 172.111.38.170
+  port: 19999
+  cipher: aes-256-gcm
+  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
+  udp: true
+- name: 🇺🇸US-172.111.38.72-0245
+  type: ss
+  server: 172.111.38.72
+  port: 19999
+  cipher: aes-256-gcm
+  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
+  udp: true
+- name: 🇺🇸US-172.111.38.69-0248
+  type: ss
+  server: 172.111.38.69
+  port: 19999
+  cipher: aes-256-gcm
+  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
+  udp: true
+- name: 🇺🇸US-23.154.136.130-0237
+  type: ss
+  server: 23.154.136.130
+  port: 19999
+  cipher: aes-256-gcm
+  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
+  udp: true
+- name: 🇺🇸US-185.230.230.18-0136
+  type: ss
+  server: 185.230.230.18
+  port: 19999
+  cipher: aes-256-gcm
+  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
+  udp: true
+- name: '🇺🇸[www.v2nodes.com] ss-US-1626... #14'
+  type: ss
+  server: 172.111.38.94
+  port: 19999
+  cipher: aes-256-gcm
+  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
+  udp: true
+- name: 🇺🇸US-23.154.136.86-0240
+  type: ss
+  server: 23.154.136.86
+  port: 19999
+  cipher: aes-256-gcm
+  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
+  udp: true
+- name: 🇺🇸US-138.197.89.234-0195
+  type: ss
+  server: 138.197.89.234
+  port: 28960
+  cipher: chacha20-ietf-poly1305
+  password: DZRy4Q3QH0jUGfKFl2jDCZ
+  udp: true
+- name: 🇺🇸US-68.67.199.108-0133
+  type: ss
+  server: 68.67.199.108
+  port: 19999
+  cipher: aes-256-gcm
+  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
+  udp: true
+- name: '🇺🇸[www.v2nodes.com] ss-US-1626... #11'
+  type: ss
+  server: 38.91.100.30
+  port: 19999
+  cipher: aes-256-gcm
+  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
+  udp: true
 proxy-groups:
 - name: PROXY
   type: select
   proxies:
   - AUTO
-  - 🇯🇵[www.v2nodes.com] ss-JP-1599...
-  - '🇮🇹 意大利 | ITA #2'
-  - United#11
-  - '🇮🇹 意大利 | ITA #1'
-  - United#8
-  - 🇪🇸[www.v2nodes.com] vless-ES-2...
+  - 🇺🇸US-216.122.186.18-0134
+  - 🇺🇸US-38.22.17.129-0216
+  - 🇺🇸US-172.111.36.151-0231
+  - 🇺🇸US-172.111.36.189-0262
+  - '🇺🇸[www.v2nodes.com] ss-US-1626... #9'
+  - 🇺🇸US-167.88.63.15-0229
+  - 🇺🇸US-142.202.49.107-0324
+  - 🇺🇸US-216.106.183.96-0285
+  - 🇺🇸US-38.91.100.216-0328
+  - '🇺🇸[www.v2nodes.com] ss-US-1626... #7'
+  - 🇺🇸US-169.197.141.52-0302
+  - '🇺🇸 美国 | USA #2'
+  - 🇺🇸US-38.121.43.231-0213
+  - 🇺🇸US-38.107.226.107-0326
+  - '🇺🇸 美国 | USA #20'
+  - 🇺🇸US-38.121.43.181-0267
+  - United#2
+  - United#4
+  - '🇺🇸 美国 | USA #19'
+  - 🇺🇸US-45.86.51.18-0139
+  - '🇺🇸[www.v2nodes.com] ss-US-1626... #6'
+  - 🇺🇸US-172.111.38.72-0245
+  - 🇺🇸US-172.111.38.69-0248
+  - 🇺🇸US-23.154.136.130-0237
+  - 🇺🇸US-185.230.230.18-0136
+  - '🇺🇸[www.v2nodes.com] ss-US-1626... #14'
+  - 🇺🇸US-23.154.136.86-0240
+  - 🇺🇸US-138.197.89.234-0195
+  - 🇺🇸US-68.67.199.108-0133
+  - '🇺🇸[www.v2nodes.com] ss-US-1626... #11'
 - name: AUTO
   type: url-test
   url: https://www.gstatic.com/generate_204
   interval: 300
   tolerance: 50
   proxies:
-  - 🇯🇵[www.v2nodes.com] ss-JP-1599...
-  - '🇮🇹 意大利 | ITA #2'
-  - United#11
-  - '🇮🇹 意大利 | ITA #1'
-  - United#8
-  - 🇪🇸[www.v2nodes.com] vless-ES-2...
+  - 🇺🇸US-216.122.186.18-0134
+  - 🇺🇸US-38.22.17.129-0216
+  - 🇺🇸US-172.111.36.151-0231
+  - 🇺🇸US-172.111.36.189-0262
+  - '🇺🇸[www.v2nodes.com] ss-US-1626... #9'
+  - 🇺🇸US-167.88.63.15-0229
+  - 🇺🇸US-142.202.49.107-0324
+  - 🇺🇸US-216.106.183.96-0285
+  - 🇺🇸US-38.91.100.216-0328
+  - '🇺🇸[www.v2nodes.com] ss-US-1626... #7'
+  - 🇺🇸US-169.197.141.52-0302
+  - '🇺🇸 美国 | USA #2'
+  - 🇺🇸US-38.121.43.231-0213
+  - 🇺🇸US-38.107.226.107-0326
+  - '🇺🇸 美国 | USA #20'
+  - 🇺🇸US-38.121.43.181-0267
+  - United#2
+  - United#4
+  - '🇺🇸 美国 | USA #19'
+  - 🇺🇸US-45.86.51.18-0139
+  - '🇺🇸[www.v2nodes.com] ss-US-1626... #6'
+  - 🇺🇸US-172.111.38.72-0245
+  - 🇺🇸US-172.111.38.69-0248
+  - 🇺🇸US-23.154.136.130-0237
+  - 🇺🇸US-185.230.230.18-0136
+  - '🇺🇸[www.v2nodes.com] ss-US-1626... #14'
+  - 🇺🇸US-23.154.136.86-0240
+  - 🇺🇸US-138.197.89.234-0195
+  - 🇺🇸US-68.67.199.108-0133
+  - '🇺🇸[www.v2nodes.com] ss-US-1626... #11'
 rules:
 - MATCH,PROXY
